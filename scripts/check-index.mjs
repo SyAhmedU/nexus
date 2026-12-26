@@ -32,7 +32,7 @@ const ALIAS = {
   mirrorscope: 'MirrorScope',
   researchflow: 'ResearchFlow',
   tracewise: 'Tracewise',
-  cadence: 'Cadence',
+  cadence: 'SurveyScope',
   callback: 'Callback',
   greenroom: 'Greenroom',
   nexus: 'Nexus',
